@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G-motor | Luxury &amp; Executive Cars</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            obsidian: '#0B0C10',
+            brand: '#E53935',
+            brandDark: '#C62828',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .hero-gradient {
+      background: linear-gradient(90deg, rgba(11,12,16,0.96) 0%, rgba(11,12,16,0.82) 45%, rgba(11,12,16,0.25) 100%);
+    }
+    @media (max-width: 768px) {
+      .hero-gradient {
+        background: linear-gradient(180deg, rgba(11,12,16,0.92) 0%, rgba(11,12,16,0.78) 60%, rgba(11,12,16,0.92) 100%);
+      }
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900 font-sans antialiased">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-obsidian/95 backdrop-blur border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-4 flex items-center justify-between gap-4">
+      <!-- Brand -->
+      <a href="#home" class="flex flex-col leading-none group">
+        <span class="text-2xl font-black italic tracking-tight text-white">
+          <span class="text-brand">G</span>-motor
+        </span>
+        <span class="text-[9px] font-semibold tracking-[0.22em] text-slate-400 uppercase mt-0.5">Drive Luxury</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#home" class="text-brand font-semibold">Home</a>
+        <a href="#brands" class="hover:text-white transition">Brands</a>
+        <a href="#inventory" class="hover:text-white transition">Inventory</a>
+        <a href="#trade-in" class="hover:text-white transition">Trade-In</a>
+        <a href="#why-us" class="hover:text-white transition">Why Us</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-3">
+        <a href="tel:09161421996" class="hidden sm:inline-flex items-center gap-1.5 text-xs font-semibold text-slate-300 hover:text-white transition">
+          <svg class="w-4 h-4 text-brand" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.95.68l1.5 4.49a1 1 0 01-.5 1.21l-2.26 1.13a11.04 11.04 0 005.52 5.52l1.13-2.26a1 1 0 011.21-.5l4.49 1.5a1 1 0 01.68.95V19a2 2 0 01-2 2h-1C9.72 21 3 14.28 3 6V5z"/>
+          </svg>
+          0916 142 1996
+        </a>
+        <a id="nav-whatsapp" href="#" target="_blank" rel="noopener"
+           class="inline-flex items-center gap-2 bg-brand hover:bg-brandDark text-white text-xs sm:text-sm font-semibold px-4 sm:px-5 py-2.5 rounded-lg transition shadow-lg shadow-brand/25">
+          Book Inspection
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative bg-obsidian text-white overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1800&q=80"
+         alt="Luxury BMW parked at G-motor"
+         class="absolute inset-0 w-full h-full object-cover object-right opacity-85" />
+    <div class="hero-gradient relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-28 sm:pt-24 sm:pb-32">
+        <div class="max-w-xl">
+          <p class="text-[11px] sm:text-xs font-bold tracking-[0.22em] text-slate-300 uppercase mb-3">
+            Verified Luxury. Exceptional Journeys.
+          </p>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.06]">
+            Find Your<br />
+            <span class="text-brand">Perfect Ride</span>
+          </h1>
+          <p class="mt-4 text-sm sm:text-base text-slate-300 leading-relaxed max-w-lg">
+            At <strong class="text-white">G-motor</strong>, we make buying executive cars simple, transparent, and secure. Explore clean, inspected <strong class="text-white">Lexus, Mercedes-Benz, BMW</strong>, and more—ready for immediate delivery.
+          </p>
+
+          <div class="mt-7 flex flex-wrap items-center gap-3">
+            <a href="#inventory"
+               class="inline-flex items-center gap-2 bg-brand hover:bg-brandDark text-white text-sm font-semibold px-6 py-3 rounded-lg transition shadow-lg shadow-brand/30">
+              Browse Our Cars <span>→</span>
+            </a>
+            <a id="hero-whatsapp" href="#" target="_blank" rel="noopener"
+               class="inline-flex items-center gap-2 border border-white/30 hover:border-white hover:bg-white/10 text-white text-sm font-semibold px-6 py-3 rounded-lg transition">
+              Chat on WhatsApp
+            </a>
+          </div>
+
+          <!-- Compact Trust Strip -->
+          <div class="mt-9 grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-white/10 text-xs">
+            <div class="flex items-center gap-2">
+              <span class="w-7 h-7 rounded-full bg-white/10 flex items-center justify-center text-brand font-bold">✓</span>
+              <span class="text-slate-200 leading-tight">Trusted<br/>Dealership</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-7 h-7 rounded-full bg-white/10 flex items-center justify-center text-brand font-bold">★</span>
+              <span class="text-slate-200 leading-tight">Luxury<br/>Selection</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-7 h-7 rounded-full bg-white/10 flex items-center justify-center text-brand font-bold">◆</span>
+              <span class="text-slate-200 leading-tight">Verified<br/>Documents</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-7 h-7 rounded-full bg-white/10 flex items-center justify-center text-brand font-bold">☎</span>
+              <span class="text-slate-200 leading-tight">Fast<br/>Support</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Overlapping Search Bar -->
+  <div class="relative z-20 max-w-6xl mx-auto px-4 sm:px-6 -mt-14">
+    <div class="bg-white rounded-2xl shadow-2xl shadow-slate-900/15 border border-slate-100 p-4 sm:p-5">
+      <!-- Tabs -->
+      <div class="flex items-center gap-2 border-b border-slate-100 pb-3 mb-4 overflow-x-auto">
+        <button data-condition="All" class="cond-tab px-4 py-1.5 rounded-lg text-xs font-bold bg-obsidian text-white transition whitespace-nowrap">
+          All Stock
+        </button>
+        <button data-condition="Foreign Used" class="cond-tab px-4 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:bg-slate-100 transition whitespace-nowrap">
+          Foreign Used (Tokunbo)
+        </button>
+        <button data-condition="Nigerian Used" class="cond-tab px-4 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:bg-slate-100 transition whitespace-nowrap">
+          Nigerian Used
+        </button>
+        <button data-condition="Brand New" class="cond-tab px-4 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:bg-slate-100 transition whitespace-nowrap">
+          Brand New
+        </button>
+      </div>
+
+      <!-- Filter Dropdowns -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+        <div>
+          <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1">Make</label>
+          <select id="filter-make" class="w-full h-11 rounded-lg border border-slate-200 bg-slate-50 px-3 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand">
+            <option value="All">All Makes</option>
+            <option value="Mercedes-Benz">Mercedes-Benz</option>
+            <option value="Lexus">Lexus</option>
+            <option value="BMW">BMW</option>
+            <option value="Range Rover">Range Rover</option>
+            <option value="Audi">Audi</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1">Body Type</label>
+          <select id="filter-body" class="w-full h-11 rounded-lg border border-slate-200 bg-slate-50 px-3 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand">
+            <option value="All">All Body Types</option>
+            <option value="SUV">SUV</option>
+            <option value="Sedan">Sedan</option>
+            <option value="Coupe">Coupe</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1">Max Price</label>
+          <select id="filter-price" class="w-full h-11 rounded-lg border border-slate-200 bg-slate-50 px-3 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand">
+            <option value="999999999">Any Budget</option>
+            <option value="35000000">Up to ₦35M</option>
+            <option value="55000000">Up to ₦55M</option>
+            <option value="85000000">Up to ₦85M</option>
+            <option value="120000000">Up to ₦120M</option>
+          </select>
+        </div>
+
+        <div class="flex items-end gap-2">
+          <button id="btn-search" class="flex-1 h-11 bg-brand hover:bg-brandDark text-white text-sm font-bold rounded-lg transition shadow-md shadow-brand/20">
+            Search Cars →
+          </button>
+          <button id="btn-reset" title="Reset filters" class="h-11 px-3 border border-slate-200 hover:bg-slate-100 text-slate-600 text-xs font-semibold rounded-lg transition">
+            Reset
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shop By Brand -->
+  <section id="brands" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-8">
+    <div class="flex items-end justify-between mb-6">
+      <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight text-obsidian">Shop By Brand</h2>
+      <button onclick="resetAndShowAll()" class="text-xs font-bold text-slate-600 hover:text-brand transition">
+        View All Brands →
+      </button>
+    </div>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
+      <button onclick="filterByBrand('Mercedes-Benz')" class="brand-card group border border-slate-200 hover:border-brand rounded-xl p-4 flex flex-col items-center justify-center gap-2 bg-white hover:shadow-md transition">
+        <span class="w-11 h-11 rounded-full bg-slate-100 group-hover:bg-brand/10 flex items-center justify-center text-lg font-black text-obsidian group-hover:text-brand transition">MB</span>
+        <span class="text-xs font-bold text-slate-800">Mercedes-Benz</span>
+      </button>
+      <button onclick="filterByBrand('Lexus')" class="brand-card group border border-slate-200 hover:border-brand rounded-xl p-4 flex flex-col items-center justify-center gap-2 bg-white hover:shadow-md transition">
+        <span class="w-11 h-11 rounded-full bg-slate-100 group-hover:bg-brand/10 flex items-center justify-center text-lg font-black text-obsidian group-hover:text-brand transition">LX</span>
+        <span class="text-xs font-bold text-slate-800">Lexus</span>
+      </button>
+      <button onclick="filterByBrand('BMW')" class="brand-card group border border-slate-200 hover:border-brand rounded-xl p-4 flex flex-col items-center justify-center gap-2 bg-white hover:shadow-md transition">
+        <span class="w-11 h-11 rounded-full bg-slate-100 group-hover:bg-brand/10 flex items-center justify-center text-lg font-black text-obsidian group-hover:text-brand transition">BM</span>
+        <span class="text-xs font-bold text-slate-800">BMW</span>
+      </button>
+      <button onclick="filterByBrand('Range Rover')" class="brand-card group border border-slate-200 hover:border-brand rounded-xl p-4 flex flex-col items-center justify-center gap-2 bg-white hover:shadow-md transition">
+        <span class="w-11 h-11 rounded-full bg-slate-100 group-hover:bg-brand/10 flex items-center justify-center text-lg font-black text-obsidian group-hover:text-brand transition">RR</span>
+        <span class="text-xs font-bold text-slate-800">Range Rover</span>
+      </button>
+      <button onclick="filterByBrand('Audi')" class="brand-card group border border-slate-200 hover:border-brand rounded-xl p-4 flex flex-col items-center justify-center gap-2 bg-white hover:shadow-md transition">
+        <span class="w-11 h-11 rounded-full bg-slate-100 group-hover:bg-brand/10 flex items-center justify-center text-lg font-black text-obsidian group-hover:text-brand transition">AU</span>
+        <span class="text-xs font-bold text-slate-800">Audi</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Featured Cars -->
+  <section id="inventory" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <div class="flex flex-wrap items-end justify-between gap-2 mb-6">
+      <div>
+        <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight text-obsidian">
+          Featured Cars
+          <span class="hidden sm:inline text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-400 ml-2">Carefully Selected. Ready For You.</span>
+        </h2>
+      </div>
+      <span id="results-count" class="text-xs font-semibold text-slate-500">Showing 6 vehicles</span>
+    </div>
+
+    <div id="cars-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Populated by JS -->
+    </div>
+
+    <div id="empty-state" class="hidden text-center py-14 border border-dashed border-slate-200 rounded-2xl mt-4">
+      <p class="text-base font-bold text-obsidian">No vehicles match that filter yet.</p>
+      <p class="text-xs text-slate-500 mt-1">Message us on WhatsApp and we can source your exact spec.</p>
+      <div class="mt-4 flex justify-center gap-3">
+        <button onclick="resetAndShowAll()" class="px-4 py-2 text-xs font-bold border border-slate-300 rounded-lg hover:bg-slate-50">Show All Cars</button>
+        <a id="empty-whatsapp" href="#" target="_blank" rel="noopener" class="px-4 py-2 text-xs font-bold bg-brand text-white rounded-lg hover:bg-brandDark">Request a Car →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Upgrade Your Drive / Trade-In Banner -->
+  <section id="trade-in" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <div class="relative rounded-2xl overflow-hidden bg-obsidian text-white">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80"
+           alt="Upgrade your drive at G-motor"
+           class="absolute inset-0 w-full h-full object-cover object-center opacity-50" />
+      <div class="relative bg-gradient-to-r from-obsidian via-obsidian/85 to-transparent p-8 sm:p-12 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+        <div class="max-w-md">
+          <h2 class="text-2xl sm:text-3xl font-black tracking-tight">Upgrade Your Drive</h2>
+          <p class="text-sm text-slate-300 mt-2">
+            Swap your current ride for a newer Lexus, Mercedes-Benz, or BMW. Fast valuation, fair pricing, zero stress.
+          </p>
+          <a id="tradein-whatsapp" href="#" target="_blank" rel="noopener"
+             class="mt-5 inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-obsidian text-sm font-bold px-5 py-3 rounded-lg transition">
+            Value Your Trade-In →
+          </a>
+        </div>
+        <div class="hidden md:block text-right pr-4">
+          <p class="text-3xl font-black italic text-white/90 leading-none">Trade In</p>
+          <p class="text-2xl font-bold italic text-brand leading-tight">Drive Up</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose G-motor -->
+  <section id="why-us" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight text-obsidian mb-6">Why Choose G-motor?</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="border border-slate-200 rounded-xl p-5 flex items-start gap-3">
+        <div class="w-10 h-10 rounded-lg bg-slate-100 flex items-center justify-center text-brand font-black shrink-0">◆</div>
+        <div>
+          <h3 class="text-sm font-bold text-obsidian">Executive Selection</h3>
+          <p class="text-xs text-slate-500 mt-1">Hand-picked Lexus, Benz, and BMW stock inspected before listing.</p>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-xl p-5 flex items-start gap-3">
+        <div class="w-10 h-10 rounded-lg bg-slate-100 flex items-center justify-center text-brand font-black shrink-0">₦</div>
+        <div>
+          <h3 class="text-sm font-bold text-obsidian">Transparent Pricing</h3>
+          <p class="text-xs text-slate-500 mt-1">Clear numbers with zero hidden surprises at inspection.</p>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-xl p-5 flex items-start gap-3">
+        <div class="w-10 h-10 rounded-lg bg-slate-100 flex items-center justify-center text-brand font-black shrink-0">⇄</div>
+        <div>
+          <h3 class="text-sm font-bold text-obsidian">Easy Trade-Ins</h3>
+          <p class="text-xs text-slate-500 mt-1">Bring your current car and upgrade smoothly on the same day.</p>
+        </div>
+      </div>
+      <div class="border border-slate-200 rounded-xl p-5 flex items-start gap-3">
+        <div class="w-10 h-10 rounded-lg bg-slate-100 flex items-center justify-center text-brand font-black shrink-0">✓</div>
+        <div>
+          <h3 class="text-sm font-bold text-obsidian">Verified Paperwork</h3>
+          <p class="text-xs text-slate-500 mt-1">Complete custom duty and vehicle docs ready for peace of mind.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews -->
+  <section class="bg-slate-50 border-y border-slate-100 py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight text-obsidian mb-6">What Our Customers Say</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm">
+          <div class="text-amber-400 text-sm mb-2">★★★★★</div>
+          <p class="text-xs sm:text-sm text-slate-600 italic leading-relaxed">
+            "Bought my Lexus RX350 from G-motor and the entire inspection and paperwork process was spotless. No back-and-forth."
+          </p>
+          <p class="mt-4 text-xs font-bold text-obsidian">Tunde A.</p>
+          <p class="text-[11px] text-slate-400">Verified Buyer</p>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm">
+          <div class="text-amber-400 text-sm mb-2">★★★★★</div>
+          <p class="text-xs sm:text-sm text-slate-600 italic leading-relaxed">
+            "Clean Mercedes-Benz inventory and honest pricing. They answered every question quickly on WhatsApp before I visited."
+          </p>
+          <p class="mt-4 text-xs font-bold text-obsidian">Chidinma O.</p>
+          <p class="text-[11px] text-slate-400">Verified Buyer</p>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm">
+          <div class="text-amber-400 text-sm mb-2">★★★★★</div>
+          <p class="text-xs sm:text-sm text-slate-600 italic leading-relaxed">
+            "Smooth trade-in experience when upgrading to a BMW X5. Fair valuation and professional service from start to finish."
+          </p>
+          <p class="mt-4 text-xs font-bold text-obsidian">Ibrahim K.</p>
+          <p class="text-[11px] text-slate-400">Verified Buyer</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-obsidian text-slate-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div>
+        <div class="text-2xl font-black italic tracking-tight text-white">
+          <span class="text-brand">G</span>-motor
+        </div>
+        <p class="text-[10px] font-semibold tracking-[0.2em] text-slate-400 uppercase mt-1">Drive Luxury</p>
+        <p class="text-xs text-slate-400 leading-relaxed mt-3 max-w-xs">
+          Executive &amp; luxury vehicles—clean stock, transparent deals, and verified paperwork.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-3">Quick Links</h3>
+        <ul class="space-y-2 text-xs">
+          <li><a href="#home" class="hover:text-brand transition">Home</a></li>
+          <li><a href="#brands" class="hover:text-brand transition">Shop by Brand</a></li>
+          <li><a href="#inventory" class="hover:text-brand transition">Featured Cars</a></li>
+          <li><a href="#trade-in" class="hover:text-brand transition">Trade-In</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-3">Our Services</h3>
+        <ul class="space-y-2 text-xs text-slate-400">
+          <li>Luxury Car Sales</li>
+          <li>Vehicle Trade-Ins</li>
+          <li>Pre-Purchase Inspection</li>
+          <li>Custom Sourcing</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-3">Contact Us</h3>
+        <ul class="space-y-2.5 text-xs">
+          <li class="flex items-center gap-2">
+            <span class="text-brand">☎</span>
+            <a href="tel:09161421996" class="hover:text-white font-semibold">0916 142 1996</a>
+          </li>
+          <li class="flex items-center gap-2">
+            <span class="text-brand">●</span>
+            <a id="footer-whatsapp" href="#" target="_blank" rel="noopener" class="hover:text-white">WhatsApp: 0916 142 1996</a>
+          </li>
+          <li class="flex items-center gap-2 text-slate-400">
+            <span class="text-brand">◷</span>
+            <span>Mon – Sat: 8:30 AM – 6:30 PM</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-slate-500">
+        <span>© 2026 G-motor. All rights reserved.</span>
+        <span class="text-slate-400">Sample preview mockup — replace placeholder prices &amp; stock with live inventory.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Vehicle Details Modal -->
+  <div id="car-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl relative animate-fade">
+      <button onclick="closeModal()" aria-label="Close modal"
+              class="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-black/60 hover:bg-black text-white flex items-center justify-center text-lg">
+        ×
+      </button>
+      <img id="modal-img" src="images" alt="" class="w-full h-60 sm:h-72 object-cover" />
+      <div class="p-6">
+        <div class="flex flex-wrap items-start justify-between gap-2">
+          <div>
+            <span id="modal-badge" class="inline-block text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-700 px-2.5 py-1 rounded-full mb-2"></span>
+            <h3 id="modal-title" class="text-xl sm:text-2xl font-black text-obsidian"></h3>
+            <p id="modal-subtitle" class="text-xs text-slate-500 mt-0.5"></p>
+          </div>
+          <p id="modal-price" class="text-xl sm:text-2xl font-black text-brand"></p>
+        </div>
+
+        <div id="modal-specs" class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-5 pt-5 border-t border-slate-100 text-xs"></div>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a id="modal-whatsapp" href="#" target="_blank" rel="noopener"
+             class="flex-1 min-w-[180px] text-center bg-brand hover:bg-brandDark text-white text-sm font-bold py-3 px-5 rounded-lg transition">
+            Inquire on WhatsApp →
+          </a>
+          <a href="tel:09161421996"
+             class="text-center border border-slate-300 hover:bg-slate-50 text-obsidian text-sm font-bold py-3 px-5 rounded-lg transition">
+            Call Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a id="float-whatsapp" href="#" target="_blank" rel="noopener"
+     class="fixed bottom-5 right-5 z-30 bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold text-xs sm:text-sm px-4 py-3 rounded-full shadow-xl flex items-center gap-2 transition">
+    <span>💬</span>
+    <span>WhatsApp</span>
+  </a>
+
+  <script>
+    // G-motor WhatsApp number in international format (09161421996 -> 2349161421996)
+    const WHATSAPP_NUMBER = '2349161421996';
+
+    const makeWaLink = (message) =>
+      `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+    // Placeholder luxury inventory (swap with G-motor's exact lot cars, photos, and prices)
+    const CARS = [
+      {
+        id: 1,
+        make: 'Mercedes-Benz',
+        title: '2022 Mercedes-Benz GLE 450',
+        trim: '4MATIC • Panoramic Roof',
+        condition: 'Foreign Used',
+        body: 'SUV',
+        mileage: '18,500 miles',
+        transmission: 'Automatic',
+        fuel: 'Petrol / Hybrid',
+        engine: '3.0L Inline-6',
+        price: 92000000,
+        priceLabel: '₦92,000,000',
+        img: 'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 2,
+        make: 'Lexus',
+        title: '2023 Audi Q7 Quattro',
+        trim: 'AWD • Red Interior',
+        condition: 'Foreign Used',
+        body: 'SUV',
+        mileage: '22,000 miles',
+        transmission: 'Automatic',
+        fuel: 'Petrol',
+        engine: '3.5L V6',
+        price: 58000000,
+        priceLabel: '₦58,000,000',
+        img: 'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 3,
+        make: 'BMW',
+        title: '2022 BMW X5 xDrive40i',
+        trim: 'M-Sport • Head-Up Display',
+        condition: 'Foreign Used',
+        body: 'SUV',
+        mileage: '14,200 miles',
+        transmission: 'Automatic',
+        fuel: 'Petrol',
+        engine: '3.0L Turbo I6',
+        price: 79000000,
+        priceLabel: '₦79,000,000',
+        img: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 4,
+        make: 'Mercedes-Benz',
+        title: '2020 BMW M4',
+        trim: 'AMG Line • Burmester Audio',
+        condition: 'Nigerian Used',
+        body: 'Sedan',
+        mileage: '31,000 miles',
+        transmission: 'Automatic',
+        fuel: 'Petrol',
+        engine: '2.0L Turbo',
+        price: 34500000,
+        priceLabel: '₦34,500,000',
+       img: 'images/BMW M4.jpg',
+      },
+      {
+        id: 5,
+        make: 'Range Rover',
+        title: '2021 Range Rover Velar',
+        trim: 'R-Dynamic • Meridian Sound',
+        condition: 'Foreign Used',
+        body: 'SUV',
+        mileage: '19,800 miles',
+        transmission: 'Automatic',
+        fuel: 'Petrol',
+        engine: '2.0L Turbo',
+        price: 84000000,
+        priceLabel: '₦84,000,000',
+        img: 'images/RANGE-ROVER.jpg',
+      },
+      {
+        id: 6,
+        make: 'Audi',
+        title: '2023 Audi Q7 Quattro',
+        trim: 'Premium Plus • 7-Seater',
+        condition: 'Brand New',
+        body: 'SUV',
+        mileage: '1,200 miles',
+        transmission: 'Automatic',
+        fuel: 'Petrol',
+        engine: '3.0L V6 Turbo',
+        price: 112000000,
+        priceLabel: '₦112,000,000',
+        img: 'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1000&q=80'
+      }
+    ];
+
+    let activeCondition = 'All';
+
+    // Wire general WhatsApp links
+    const generalMsg = 'Hello G-motor, I saw your website preview and would like to inquire about available luxury cars.';
+    document.getElementById('nav-whatsapp').href = makeWaLink('Hello G-motor, I would like to book a vehicle inspection.');
+    document.getElementById('hero-whatsapp').href = makeWaLink(generalMsg);
+    document.getElementById('empty-whatsapp').href = makeWaLink('Hello G-motor, I am looking for a specific luxury car.');
+    document.getElementById('tradein-whatsapp').href = makeWaLink('Hello G-motor, I would like to value my current car for a trade-in.');
+    document.getElementById('footer-whatsapp').href = makeWaLink(generalMsg);
+    document.getElementById('float-whatsapp').href = makeWaLink(generalMsg);
+
+    function renderCars() {
+      const make = document.getElementById('filter-make').value;
+      const body = document.getElementById('filter-body').value;
+      const maxPrice = Number(document.getElementById('filter-price').value);
+
+      const filtered = CARS.filter(car => {
+        const matchCond = activeCondition === 'All' || car.condition === activeCondition;
+        const matchMake = make === 'All' || car.make === make;
+        const matchBody = body === 'All' || car.body === body;
+        const matchPrice = car.price <= maxPrice;
+        return matchCond && matchMake && matchBody && matchPrice;
+      });
+
+      const grid = document.getElementById('cars-grid');
+      const empty = document.getElementById('empty-state');
+      const count = document.getElementById('results-count');
+
+      count.textContent = `Showing ${filtered.length} vehicle${filtered.length === 1 ? '' : 's'}`;
+
+      if (!filtered.length) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+
+      empty.classList.add('hidden');
+      grid.innerHTML = filtered.map(car => `
+        <article class="group bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-slate-300 transition flex flex-col">
+          <div class="relative h-52 overflow-hidden bg-slate-100">
+            <img src="${car.img}" alt="${car.title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 left-3 bg-obsidian/85 backdrop-blur text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full">
+              ${car.condition}
+            </span>
+          </div>
+          <div class="p-4 flex flex-col flex-1">
+            <h3 class="text-sm sm:text-base font-extrabold text-obsidian leading-snug">${car.title}</h3>
+            <p class="text-[11px] text-slate-500 mt-1">${car.trim} • ${car.mileage}</p>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+              <span class="text-base sm:text-lg font-black text-obsidian">${car.priceLabel}</span>
+              <div class="flex items-center gap-2">
+                <button onclick="openModal(${car.id})"
+                        class="text-[11px] font-bold px-3 py-2 rounded-lg border border-slate-200 hover:border-obsidian text-slate-700 transition">
+                  Details
+                </button>
+                <a href="${makeWaLink(`Hello G-motor, I'm interested in the ${car.title} (${car.priceLabel}). Is it still available?`)}"
+                   target="_blank" rel="noopener"
+                   class="text-[11px] font-bold px-3 py-2 rounded-lg bg-brand hover:bg-brandDark text-white transition">
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function openModal(id) {
+      const car = CARS.find(c => c.id === id);
+      if (!car) return;
+      document.getElementById('modal-img').src = car.img;
+      document.getElementById('modal-img').alt = car.title;
+      document.getElementById('modal-badge').textContent = car.condition;
+      document.getElementById('modal-title').textContent = car.title;
+      document.getElementById('modal-subtitle').textContent = car.trim;
+      document.getElementById('modal-price').textContent = car.priceLabel;
+      document.getElementById('modal-specs').innerHTML = `
+        <div class="bg-slate-50 rounded-lg p-2.5"><p class="text-slate-400">Mileage</p><p class="font-bold text-obsidian mt-0.5">${car.mileage}</p></div>
+        <div class="bg-slate-50 rounded-lg p-2.5"><p class="text-slate-400">Engine</p><p class="font-bold text-obsidian mt-0.5">${car.engine}</p></div>
+        <div class="bg-slate-50 rounded-lg p-2.5"><p class="text-slate-400">Gearbox</p><p class="font-bold text-obsidian mt-0.5">${car.transmission}</p></div>
+        <div class="bg-slate-50 rounded-lg p-2.5"><p class="text-slate-400">Fuel</p><p class="font-bold text-obsidian mt-0.5">${car.fuel}</p></div>
+      `;
+      document.getElementById('modal-whatsapp').href = makeWaLink(
+        `Hello G-motor, I'd like to inspect or get more details on the ${car.title} listed at ${car.priceLabel}.`
+      );
+      const modal = document.getElementById('car-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('car-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function filterByBrand(brand) {
+      document.getElementById('filter-make').value = brand;
+      renderCars();
+      document.getElementById('inventory').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function resetAndShowAll() {
+      activeCondition = 'All';
+      document.getElementById('filter-make').value = 'All';
+      document.getElementById('filter-body').value = 'All';
+      document.getElementById('filter-price').value = '999999999';
+      document.querySelectorAll('.cond-tab').forEach(btn => {
+        const isAll = btn.dataset.condition === 'All';
+        btn.className = isAll
+          ? 'cond-tab px-4 py-1.5 rounded-lg text-xs font-bold bg-obsidian text-white transition whitespace-nowrap'
+          : 'cond-tab px-4 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:bg-slate-100 transition whitespace-nowrap';
+      });
+      renderCars();
+    }
+
+    document.querySelectorAll('.cond-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        activeCondition = tab.dataset.condition;
+        document.querySelectorAll('.cond-tab').forEach(btn => {
+          btn.className = 'cond-tab px-4 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:bg-slate-100 transition whitespace-nowrap';
+        });
+        tab.className = 'cond-tab px-4 py-1.5 rounded-lg text-xs font-bold bg-obsidian text-white transition whitespace-nowrap';
+        renderCars();
+      });
+    });
+
+    document.getElementById('btn-search').addEventListener('click', () => {
+      renderCars();
+      document.getElementById('inventory').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    document.getElementById('btn-reset').addEventListener('click', resetAndShowAll);
+
+    document.getElementById('car-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'car-modal') closeModal();
+    });
+
+    renderCars();
+  </script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+/* G-motor Design Tokens & Custom Styles */
+:root {
+  --bg-obsidian: #0b0c10;
+  --bg-surface: #ffffff;
+  --bg-muted: #f8fafc;
+  --text-primary: #0f172a;
+  --text-secondary: #64748b;
+  --accent-red: #e53935;
+  --accent-red-dark: #c62828;
+  --whatsapp-green: #25d366;
+  --whatsapp-green-dark: #1ebe5d;
+  --border-subtle: #e2e8f0;
+  --radius-card: 16px;
+  --radius-btn: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Header & Navigation */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(11, 12, 16, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.brand-mark {
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+}
+
+.brand-mark span {
+  color: var(--accent-red);
+}
+
+/* Hero Section & Scrims */
+.hero-section {
+  position: relative;
+  background-color: var(--bg-obsidian);
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.hero-gradient {
+  background: linear-gradient(
+    90deg,
+    rgba(11, 12, 16, 0.96) 0%,
+    rgba(11, 12, 16, 0.82) 45%,
+    rgba(11, 12, 16, 0.25) 100%
+  );
+}
+
+@media (max-width: 768px) {
+  .hero-gradient {
+    background: linear-gradient(
+      180deg,
+      rgba(11, 12, 16, 0.92) 0%,
+      rgba(11, 12, 16, 0.78) 60%,
+      rgba(11, 12, 16, 0.92) 100%
+    );
+  }
+}
+
+/* Overlapping Search Bar */
+.search-card {
+  background: var(--bg-surface);
+  border: 1px solid #f1f5f9;
+  border-radius: 16px;
+  box-shadow: 0 20px 45px -12px rgba(15, 23, 42, 0.18);
+}
+
+.cond-tab {
+  border-radius: 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.375rem 1rem;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.cond-tab.is-active {
+  background-color: var(--bg-obsidian);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* Brand & Inventory Cards */
+.brand-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.brand-card:hover {
+  border-color: var(--accent-red);
+  box-shadow: 0 8px 20px -6px rgba(15, 23, 42, 0.1);
+  transform: translateY(-2px);
+}
+
+.car-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.car-card:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 18px 32px -12px rgba(15, 23, 42, 0.14);
+}
+
+.car-card img {
+  transition: transform 0.45s ease;
+}
+
+.car-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Buttons */
+.btn-brand {
+  background-color: var(--accent-red);
+  color: #ffffff;
+  border-radius: var(--radius-btn);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-brand:hover {
+  background-color: var(--accent-red-dark);
+}
+
+.btn-brand:active {
+  transform: scale(0.98);
+}
+
+/* Modal Animation */
+@keyframes modalPop {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modal-panel {
+  animation: modalPop 0.2s ease-out;
+}
+
+/* Floating WhatsApp Button */
+.whatsapp-float {
+  background-color: var(--whatsapp-green);
+  color: #ffffff;
+  box-shadow: 0 12px 28px -6px rgba(37, 211, 102, 0.45);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.whatsapp-float:hover {
+  background-color: var(--whatsapp-green-dark);
+  transform: translateY(-2px);
+}
